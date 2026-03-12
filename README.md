@@ -6,6 +6,7 @@ Analizar los factores que influyen en la cancelación de clientes en Telecom X.
 ## Tecnologías utilizadas
 - Python
 - Pandas
+- NumPy
 - Matplotlib
 - Seaborn
 - Google Colab
@@ -17,3 +18,4 @@ Analizar los factores que influyen en la cancelación de clientes en Telecom X.
 
 ## Conclusiones
 Los clientes con contratos mensuales y mayor costo mensual presentan mayor probabilidad de evasión.
+
